@@ -1,3 +1,80 @@
 body {
-    background-color: rebeccapurple;
+    background-color: white;
+    margin:0;
+}
+
+header{
+    height:20vh;
+    background-color: rgb(5, 0, 109);
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.wrap{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+.resto-title{
+    font-size:45px;
+    font-weight:600;
+    color:white;
+    margin-bottom: 25px;
+}
+
+.page{
+    width:40vw;
+    border-radius: 12px;
+    background-color: antiquewhite;
+}
+
+.page img{
+    width:40vw;
+    border-radius: 12px;
+}
+
+.welcome-text{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#content{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+}
+
+.page-desc{
+    margin:10px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hrs{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.operating-hrs{
+    font-size:24px;
+}
+.day{
+    font-size:18px;
+
+}
+
+.welcome-title{
+    font-size:28px;
+    margin:8px;
+    margin-top:18px;
+}
+
+.welcome-desc{
+    font-size:20px;
+    margin-bottom:18px;
 }
