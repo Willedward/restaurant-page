@@ -1,5 +1,6 @@
+//home.js
 import './style.css';
-import asianResto from './images/asianResto.jpg';
+import asianResto from './images/asian-resto.jpg';
 import {deleting} from './del.js';
 
 
@@ -8,7 +9,7 @@ const asianresto_img = document.createElement('img');
 asianresto_img.src = asianResto;
 const content = document.querySelector('#content');
 
-export const build_home = (function () {
+export function build_home() {
     deleting();
     
     const welcome_text = document.createElement('div');
@@ -62,4 +63,4 @@ export const build_home = (function () {
     hrs.appendChild(day2);
     hrs.appendChild(time2);
 
-});
+};

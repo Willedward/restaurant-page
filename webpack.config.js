@@ -16,7 +16,7 @@ export default{
     },
     plugins: [
         new HtmlWebpackPlugin({
-            template: "./src/template.html"
+            template: "./src/template.html",
         }),
     ],
     module: {

@@ -1,4 +1,4 @@
-const deleting = (function (){
+export function deleting() {
     const content = document.querySelector('#content');
-    content.innerHtml = "";
-});
+    content.innerHTML = "";
+};
